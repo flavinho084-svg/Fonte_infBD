@@ -1,3 +1,5 @@
+<img width="1919" height="1015" alt="Captura de tela 2026-11-27 220057" src="https://github.com/user-attachments/assets/1c2776b4-d323-49ca-a10d-bfe6a6177359" />
+<img width="1919" height="1015" alt="Captura de tela 2026-11-27 220057" src="https://github.com/user-attachments/assets/a8f9f2b5-e957-45e6-86c0-d59479b33c13" />
 # Fonte_infBD
 Atividades desenvolvidas durante o 1° Semestre da faculdade de GPI FATEC-SJC
 
@@ -34,3 +36,12 @@ Nesse trabalho eu analisei os dados de reparação de danos ambientais de 2019 a
 Vi que um dos principais tipos de intervenção é o plantio para recuperar as áreas afetadas, e que a maioria dos registros são dos biomas Mata Atlântica e Cerrado.
 
 <img width="1269" height="702" alt="Perguntas e Respontas - Power BI" src="https://github.com/user-attachments/assets/78f1f1e7-fadc-488f-8634-ba7398dc9a1e" />
+
+<img width="1919" height="1031" alt="Captura de tela 2026-11-27 222348" src="https://github.com/user-attachments/assets/21a5f44f-9cc5-4651-a779-0d88f1c01789" />
+<img width="1919" height="1034" alt="Captura de tela 2026-11-27 215857" src="https://github.com/user-attachments/assets/3e328e6e-b83e-4b8c-b232-d9a0f16958e0" />
+<img width="1919" height="1015" alt="Captura de tela 2026-11-27 220057" src="https://github.com/user-attachments/assets/94b0fc4f-9d14-4455-ab86-e1f88c35907b" />
+
+
+
+
+
